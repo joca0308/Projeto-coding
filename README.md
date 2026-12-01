@@ -11,7 +11,7 @@ Alunos:
 
 01934637 - Miguel Carte Siqueira Angelote
 
-## -1. Visão Geral do Projeto
+## 1. Visão Geral do Projeto
 
 O Clarêncio Calc é uma aplicação web interativa que transforma uma calculadora tradicional em uma conversa dinâmica em estilo história em quadrinhos (gibi). Desenvolvida pela nossa equipe como projeto integrador de ADS, a solução une processamento de linguagem natural matemática, animações vetoriais reativas e gamificação.
 
@@ -23,7 +23,7 @@ Aplicação em Produção (Deploy): [Insira aqui o link da Vercel / Netlify / Gi
 
 Log de Engenharia de Prompt: /docs/prompts/log-prompts.md
 
-## -2. Funcionalidades Principais
+## 2. Funcionalidades Principais
 
  -Calculadora Conversacional em Linguagem Natural: Interpreta expressões escritas de forma natural em português (ex.: "15% de 320", "raiz de 144", "2 ^ 10", "e dividido por 2?").
 
