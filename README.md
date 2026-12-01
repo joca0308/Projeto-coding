@@ -31,28 +31,6 @@ Log de Engenharia de Prompt: /docs/prompts/log-prompts.md
 
 -Histórico de Páginas do Gibi: Gaveta deslizante que registra cronologicamente todas as interações, expressões interpretadas e resultados.
 
--3. Arquitetura e Princípio da Responsabilidade Única (SRP)
-
-Para garantir alta coesão, baixo acoplamento e facilidade na criação de testes unitários, estruturamos o código seguindo rigorosamente o Princípio da Responsabilidade Única (SRP):
-
-+-------------------------------------------------------------------+
-|                        INTERFACE (index.html)                     |
-|         Balões de Gibi • Palco SVG Central • Caixa Expansível     |
-+---------------------------------+---------------------------------+
-                                  |
-         +------------------------+------------------------+
-         |                        |                        |
-         v                        v                        v
-+-----------------+    +--------------------+    +------------------+
-|  ClarenceFace   |    | ConversationalMath |    | CompetitiveQuiz  |
-|   Controller    |    |       Engine       |    |      Engine      |
-+-----------------+    +--------------------+    +------------------+
-| • Gerencia SVG  |    | • Normaliza texto  |    | • Gera desafios  |
-| • Troca humores |    | • Tokeniza conta   |    | • Escala níveis  |
-| • Anima fala e  |    | • Avalia via       |    | • Controla o     |
-|   piscar        |    |   Shunting-Yard    |    |   streak (🔥)    |
-+-----------------+    +--------------------+    +------------------+
-
 
 Divisão de Responsabilidades:
 
