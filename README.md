@@ -1,4 +1,4 @@
-#Clarêncio Calc — Calculadora Conversacional & Jogo em Quadrinhos
+# Clarêncio Calc — Calculadora Conversacional & Jogo em Quadrinhos
 
 Projeto coding — Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)
 
@@ -7,7 +7,7 @@ Alunos:
 01895570 - Joao carlos
 01929256 - Luciandro dos Santos Cabral
 
-##-1. Visão Geral do Produto
+## -1. Visão Geral do Produto
 
 O Clarêncio Calc é uma aplicação web interativa que transforma uma calculadora tradicional em uma conversa dinâmica em estilo história em quadrinhos (gibi). Desenvolvida pela nossa equipe como projeto integrador de ADS, a solução une processamento de linguagem natural matemática, animações vetoriais reativas e gamificação.
 
