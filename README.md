@@ -1,4 +1,4 @@
-# Clarêncio Calc — Calculadora Conversacional & Jogo em Quadrinhos
+# Clarêncio Calc — Calculadora Interativa
 
 Projeto coding — Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)
 
