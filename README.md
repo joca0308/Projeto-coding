@@ -11,6 +11,8 @@ Alunos:
 
 01934637 - Miguel Carte Siqueira Angelote
 
+01935658 - joao victor gomes monteiro
+
 ## 1. Visão Geral do Projeto
 
 O Clarêncio Calc é uma aplicação web interativa que transforma uma calculadora tradicional em uma conversa dinâmica em estilo história em quadrinhos (gibi). Desenvolvida pela nossa equipe como projeto integrador de ADS, a solução une processamento de linguagem natural matemática, animações vetoriais reativas e gamificação.
