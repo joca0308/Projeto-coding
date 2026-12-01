@@ -5,9 +5,11 @@ Projeto coding — Curso Superior de Tecnologia em Análise e Desenvolvimento de
 Alunos:  
 01887956 - Matheus Cainã Gomes da Silva
 
-01895570 - Joao carlos
+01895570 - Joao carlos Inocencio de Lucena
 
 01929256 - Luciandro dos Santos Cabral
+
+01934637 - Miguel Carte Siqueira Angelote
 
 ## -1. Visão Geral do Produto
 
@@ -21,7 +23,7 @@ Aplicação em Produção (Deploy): [Insira aqui o link da Vercel / Netlify / Gi
 
 Log de Engenharia de Prompt: /docs/prompts/log-prompts.md
 
--2. Funcionalidades Principais
+## -2. Funcionalidades Principais
 
  -Calculadora Conversacional em Linguagem Natural: Interpreta expressões escritas de forma natural em português (ex.: "15% de 320", "raiz de 144", "2 ^ 10", "e dividido por 2?").
 
@@ -34,7 +36,7 @@ Log de Engenharia de Prompt: /docs/prompts/log-prompts.md
 -Histórico de Páginas do Gibi: Gaveta deslizante que registra cronologicamente todas as interações, expressões interpretadas e resultados.
 
 
-Divisão de Responsabilidades:
+## Divisão de Responsabilidades:
 
 ClarenceFaceController: Responsável exclusivamente pela camada visual do personagem (manipulação de grupos SVG, expressões faciais, animações CSS e temporizadores de piscar/falar). Não possui nenhuma regra de negócio matemática.
 
