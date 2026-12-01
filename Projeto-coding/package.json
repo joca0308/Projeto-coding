@@ -1,0 +1,17 @@
+{
+"name": "projeto-coding",
+"version": "1.0.0",
+"description": "Clarêncio Calc — Calculadora Conversacional e Jogo em Quadrinhos (Projeto Prático Integrador ADS)",
+"type": "module",
+"scripts": {
+"test": "node --test tests/mathEngine.test.js"
+},
+"keywords": [
+"calculadora",
+"chatbot",
+"ads",
+"clean-code",
+"shunting-yard"
+],
+"license": "MIT"
+}
