@@ -1,4 +1,4 @@
-# 🤖 Log de Engenharia de Prompt e Auditoria Técnica
+# 1. Log de Engenharia de Prompt e Auditoria Técnica
 
 Em conformidade com o **Protocolo de Uso Consciente e Responsável de IA** da disciplina de ADS, documentamos abaixo os prompts estruturados utilizados durante o desenvolvimento do **Clarêncio Calc**, bem como as validações e ajustes realizados pela equipe.
 
