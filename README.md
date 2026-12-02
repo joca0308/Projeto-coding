@@ -46,7 +46,7 @@ ConversationalMathEngine: Responsável exclusivamente pela interpretação de li
 
 CompetitiveQuizEngine: Responsável exclusivamente pela lógica do jogo competitivo, geração procedural de perguntas por nível de dificuldade, verificação de respostas e controle do contador de sequência (streak).
 
-🛡️ 4. Segurança e Boas Práticas (Clean Code)
+## 3. Segurança e Boas Práticas (Clean Code)
 
 Avaliação Matemática Segura (Zero eval()): Em conformidade com as diretrizes de segurança (OWASP), não utilizamos eval() ou new Function() para resolver expressões digitadas pelo usuário. Implementamos um tokenizador próprio aliado ao algoritmo Shunting-Yard (notação polonesa reversa), eliminando riscos de injeção de código (XSS).
 
@@ -54,7 +54,7 @@ Tratamento Consistente de Exceções: Entradas inválidas, parênteses desbalanc
 
 UI/UX Acessível: Caixa de entrada expansível (<textarea>) que se adapta automaticamente ao tamanho da expressão digitada, evitando cortes de texto em telas menores.
 
-🛠️ 5. Stack Tecnológica e Fluxo de Versionamento (GitHub Desktop)
+## 4. Stack Tecnológica e Fluxo de Versionamento (GitHub Desktop)
 
 Frontend: HTML5 Semântico, SVG Vetorial, CSS3 (Keyframe Animations) e Tailwind CSS.
 
