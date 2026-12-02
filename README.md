@@ -70,7 +70,7 @@ Commits Semânticos: Alterações revisadas visualmente e registradas com commit
 
 Sincronização e Pull Requests: Publicação das branches (Publish/Push) no repositório remoto do GitHub e abertura de Pull Requests (PRs) diretamente pelo GitHub Desktop para revisão da equipe e merge seguro após validação da esteira de testes.
 
-🤖 8. Uso Responsável de IA Generativa
+## 8. Uso Responsável de IA Generativa
 Em alinhamento com o protocolo da disciplina, utilizamos assistentes de IA Generativa (Google Gemini) como copiloto estratégico durante a concepção, prototipação de animações SVG, estruturação do algoritmo Shunting-Yard e refatoração modular.
 
 Todo o código sugerido passou por auditoria técnica, testes e ajustes manuais pela equipe, garantindo domínio total sobre cada linha entregue. O histórico completo dos prompts utilizados, saídas obtidas e refatorações aplicadas pela equipe está documentado em:
