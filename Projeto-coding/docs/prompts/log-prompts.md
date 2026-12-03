@@ -1,3 +1,12 @@
+<img width="1147" height="377" alt="Captura de tela 2026-12-03 134304" src="https://github.com/user-attachments/assets/fe94ac74-1106-4ed2-a5c9-9ec52c24d6e9" />
+<img width="1147" height="377" alt="Captura de tela 2026-12-03 134304" src="https://github.com/user-attachments/assets/83284a65-faa6-42aa-8750-194697f90228" />
+<img width="1072" height="537" alt="Captura de tela 2026-12-03 134246" src="https://github.com/user-attachments/assets/a6a083fb-6fe6-4311-8904-7a94ac6818b9" />
+<img width="1112" height="707" alt="Captura de tela 2026-12-03 134234" src="https://github.com/user-attachments/assets/068e45ab-cb4a-43e4-9df1-656578004be6" />
+<img width="1097" height="847" alt="Captura de tela 2026-12-03 134221" src="https://github.com/user-attachments/assets/f4801f3a-69ba-41e6-9e75-fa5bf8a97c25" />
+<img width="1017" height="607" alt="Captura de tela 2026-12-03 134210" src="https://github.com/user-attachments/assets/a8612738-8dc7-4386-be82-26d17ca946f6" />
+<img width="1153" height="712" alt="Captura de tela 2026-12-03 134201" src="https://github.com/user-attachments/assets/dc532efb-849c-4d68-885d-0794c959f1b4" />
+<img width="972" height="420" alt="Captura de tela 2026-12-03 134153" src="https://github.com/user-attachments/assets/f23c4a71-4457-4d7c-b5ea-fafe6fc102cb" />
+<img width="1021" height="696" alt="Captura de tela 2026-12-03 134137" src="https://github.com/user-attachments/assets/bc9d94e3-8ce8-425b-b2d9-64f16a64b603" />
 # 1. Log de Engenharia de Prompt e Auditoria Técnica
 
 Em conformidade com o **Protocolo de Uso Consciente e Responsável de IA** da disciplina de ADS, documentamos abaixo os prompts estruturados utilizados durante o desenvolvimento do **Clarêncio Calc**, bem como as validações e ajustes realizados pela equipe.
