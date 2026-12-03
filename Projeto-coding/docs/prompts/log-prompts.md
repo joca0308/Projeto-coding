@@ -1,4 +1,4 @@
-# 1. Log de Engenharia de Prompt e Auditoria Técnica
+# 1. Registros dos Prompt
 
 Em conformidade com o **Protocolo de Uso Consciente e Responsável de IA** da disciplina de ADS, documentamos abaixo os prompts estruturados utilizados durante o desenvolvimento do **Clarêncio Calc**, bem como as validações e ajustes realizados pela equipe.
 
@@ -24,6 +24,7 @@ Em conformidade com o **Protocolo de Uso Consciente e Responsável de IA** da di
 * **Prompt utilizado:** *"Separe o projeto em módulos ES6 (`src/js/`), crie um modo competitivo com sequência de acertos (🔥) e configure testes automatizados."*
 * **Auditoria e Ajustes da Equipe:** Extraímos `CompetitiveQuizEngine.js`, configuramos o `package.json` usando o `node:test` nativo (sem dependências pesadas) e criamos a esteira `.github/workflows/ci.yml` para validação automática no GitHub Actions.
 
+## fotos:
 <img width="1147" height="377" alt="Captura de tela 2026-12-03 134304" src="https://github.com/user-attachments/assets/fe94ac74-1106-4ed2-a5c9-9ec52c24d6e9" />
 <img width="1147" height="377" alt="Captura de tela 2026-12-03 134304" src="https://github.com/user-attachments/assets/83284a65-faa6-42aa-8750-194697f90228" />
 <img width="1072" height="537" alt="Captura de tela 2026-12-03 134246" src="https://github.com/user-attachments/assets/a6a083fb-6fe6-4311-8904-7a94ac6818b9" />
