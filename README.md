@@ -76,3 +76,8 @@ Em alinhamento com o protocolo da disciplina, utilizamos assistentes de IA Gener
 Todo o código sugerido passou por auditoria técnica, testes e ajustes manuais pela equipe, garantindo domínio total sobre cada linha entregue. O histórico completo dos prompts utilizados, saídas obtidas e refatorações aplicadas pela equipe está documentado em:
 
 👉 docs/prompts/log-prompts.md
+
+
+6. Conclusão do Projeto
+
+O desenvolvimento do Clarêncio Calc consolidou, na prática, os pilares fundamentais da engenharia de software moderna trabalhados ao longo da disciplina de Análise e Desenvolvimento de Sistemas. Ao transformar um problema clássico — uma calculadora — em uma experiência conversacional e gamificada, nossa equipe pôde exercitar desde a concepção de interfaces reativas no DOM até a arquitetura desacoplada orientada ao Princípio da Responsabilidade Única (SRP).
