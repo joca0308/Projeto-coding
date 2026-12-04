@@ -52,7 +52,7 @@ Avaliação Matemática Segura (Zero eval()): Em conformidade com as diretrizes 
 
 Tratamento Consistente de Exceções: Entradas inválidas, parênteses desbalanceados, raízes de números negativos e divisões por zero são capturados de forma controlada, exibindo feedback claro ao usuário sem quebrar o estado da aplicação.
 
-UI/UX Acessível: Caixa de entrada expansível (<textarea>) que se adapta automaticamente ao tamanho da expressão digitada, evitando cortes de texto em telas menores.
+UI/UX Acessível: Caixa de entrada expansível que se adapta automaticamente ao tamanho da expressão digitada, evitando cortes de texto em telas menores.
 
 ## 4. Stack Tecnológica e Fluxo de Versionamento (GitHub Desktop)
 
