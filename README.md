@@ -21,7 +21,7 @@ No centro da interface, o rosto vetorial do Clarêncio reage em tempo real a cad
 
 -Links Rápidos
 
-Aplicação em Produção (Deploy): [Insira aqui o link da Vercel / Netlify / GitHub Pages]
+Aplicação em Produção (Deploy): https://joca0308.github.io/Projeto-coding/Projeto-coding/
 
 Log de Engenharia de Prompt: /docs/prompts/log-prompts.md
 
